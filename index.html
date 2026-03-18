@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="新泽西一日游完整攻略 — Jersey City → 普林斯顿大学 → Supercharged 卡丁车。含小红书、Yelp、Google 真实评价。">
+<title>NJ 一日游攻略 · 普林斯顿 + Supercharged</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--c-bg:#f5f1ea;--c-surface:#fffdf8;--c-ink:#1e1810;--c-ink2:#5c4f3a;--c-ink3:#9a8a72;--c-gold:#c8861e;--c-gold-lt:#f0c96a;--c-road:#d4a020;--c-road-dk:#a87a10;--c-xhs:#dd2222;--c-yelp:#c0200e;--c-google:#1967d2;--c-tri:#009060;--c-border:rgba(180,150,80,0.2);--r-card:16px;--r-pill:100px;--shadow-sm:0 2px 8px rgba(0,0,0,0.08);--shadow-md:0 6px 24px rgba(0,0,0,0.10);--shadow-lg:0 12px 40px rgba(0,0,0,0.14);--t-fast:0.18s ease;--t-med:0.32s ease}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--c-bg);color:var(--c-ink);font-family:'Noto Sans SC',sans-serif;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;background:var(--c-ink)}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(rgba(30,24,16,0.75),rgba(30,24,16,0.9)),repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(180,150,80,0.07) 40px),repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(180,150,80,0.07) 40px),radial-gradient(ellipse 80% 60% at 60% 40%,#2d4a1e,transparent 70%),radial-gradient(ellipse 60% 80% at 20% 70%,#1a3050,transparent 60%),#1e1810;background-size:auto,40px 40px,40px 40px,100%,100%,100%}
+.hero-road{position:absolute;bottom:0;left:0;right:0;height:6px;background:repeating-linear-gradient(90deg,var(--c-road) 0,var(--c-road) 40px,transparent 40px,transparent 60px);animation:roadScroll 1.2s linear infinite}
+@keyframes roadScroll{to{background-position:60px 0}}
+.hero-content{position:relative;z-index:2;text-align:center;padding:40px 24px;max-width:700px}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(200,134,30,0.15);border:1px solid rgba(200,134,30,0.35);border-radius:var(--r-pill);padding:6px 18px;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--c-gold-lt);margin-bottom:28px}
+.live-dot{width:6px;height:6px;background:#4caf50;border-radius:50%;animation:blink 1.4s ease-in-out infinite;display:inline-block}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero-title{font-family:'Syne',sans-serif;font-size:clamp(2.6rem,7vw,5rem);font-weight:800;line-height:1.0;color:#fff;letter-spacing:-1px;margin-bottom:8px}
+.hero-title .accent{color:var(--c-gold-lt)}
+.hero-sub{font-family:'Noto Serif SC',serif;font-size:clamp(1rem,2.5vw,1.2rem);color:rgba(255,255,255,0.55);font-weight:300;margin-bottom:32px}
+.route-chips{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.route-chip{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.13);border-radius:var(--r-pill);padding:8px 16px;font-size:13px;color:rgba(255,255,255,0.82);font-weight:500}
+.route-arrow{color:var(--c-gold-lt);font-size:18px;font-weight:700}
+.source-row{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:40px}
+.src-badge{font-size:10px;font-weight:700;padding:4px 12px;border-radius:var(--r-pill);display:flex;align-items:center;gap:5px}
+.src-xhs{background:rgba(221,34,34,0.18);color:#ff9090;border:1px solid rgba(221,34,34,0.3)}
+.src-yelp{background:rgba(192,32,14,0.18);color:#ffb0a0;border:1px solid rgba(192,32,14,0.3)}
+.src-google{background:rgba(25,103,210,0.18);color:#90bcf8;border:1px solid rgba(25,103,210,0.3)}
+.src-tri{background:rgba(0,144,96,0.18);color:#80ddb8;border:1px solid rgba(0,144,96,0.3)}
+.hero-cta{display:inline-flex;align-items:center;gap:10px;background:var(--c-gold);color:#fff;font-family:'Syne',sans-serif;font-size:15px;font-weight:700;padding:14px 32px;border-radius:var(--r-pill);text-decoration:none;box-shadow:0 4px 20px rgba(200,134,30,0.4)}
+.hero-cta:hover{background:#d49a28}
+.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,0.35);font-size:11px;letter-spacing:2px;text-align:center;animation:bounce 2s ease-in-out infinite}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+.stats-strip{background:var(--c-ink);display:flex;flex-wrap:wrap;justify-content:center}
+.stat-item{flex:1;min-width:120px;padding:20px 24px;text-align:center;border-right:1px solid rgba(255,255,255,0.06)}
+.stat-item:last-child{border-right:none}
+.stat-num{font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--c-gold-lt);line-height:1}
+.stat-label{font-size:11px;color:rgba(255,255,255,0.38);margin-top:4px;letter-spacing:1px}
+.main{max-width:1100px;margin:0 auto;padding:0 20px 80px}
+.sec-head{display:flex;align-items:center;gap:16px;margin:60px 0 32px}
+.sec-head h2{font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:var(--c-ink);white-space:nowrap}
+.sec-head .line{flex:1;height:1px;background:var(--c-border)}
+.sec-head .en{font-size:11px;font-weight:600;letter-spacing:2px;color:var(--c-ink3);text-transform:uppercase}
+.map-box{position:relative;background:#e9e3d4;border-radius:24px;overflow:hidden;border:1px solid rgba(180,150,80,0.25);box-shadow:var(--shadow-lg);margin-bottom:16px}
+.map-box::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(150,120,60,0.06) 40px),repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(150,120,60,0.06) 40px),radial-gradient(ellipse 70% 50% at 30% 70%,rgba(168,200,140,0.3),transparent 60%),radial-gradient(ellipse 50% 40% at 75% 25%,rgba(140,190,220,0.25),transparent 50%);background-size:40px 40px,40px 40px,100% 100%,100% 100%;pointer-events:none;z-index:0}
+.map-inner{position:relative;z-index:1;padding:40px 24px;display:flex;flex-direction:column;align-items:center}
+.c-road{position:absolute;left:50%;top:0;bottom:0;width:36px;transform:translateX(-50%);background:var(--c-road);z-index:2;overflow:hidden}
+.c-road::before,.c-road::after{content:'';position:absolute;top:0;bottom:0;width:4px;background:var(--c-road-dk)}
+.c-road::before{left:0}.c-road::after{right:0}
+.dashes{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;gap:12px;padding-top:20px;animation:df 0.6s linear infinite}
+@keyframes df{to{transform:translateY(24px)}}
+.dash{width:4px;height:12px;background:rgba(255,255,255,0.75);border-radius:2px;flex-shrink:0}
+.wrow{display:grid;grid-template-columns:1fr 80px 1fr;align-items:start;width:100%;max-width:880px;position:relative;z-index:10}
+.wrow.flip{direction:rtl}.wrow.flip>*{direction:ltr}
+.wcol{padding:16px 0}
+.wrow:not(.flip) .wcol{padding-right:24px}
+.wrow.flip .wcol{padding-left:24px}
+.pcol{display:flex;flex-direction:column;align-items:center;padding-top:20px;z-index:5}
+.pin{display:flex;flex-direction:column;align-items:center}
+.pball{width:48px;height:48px;border-radius:50% 50% 50% 4px;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 4px 12px rgba(0,0,0,0.25);transform:rotate(-45deg);flex-shrink:0}
+.pball-i{transform:rotate(45deg);line-height:1}
+.pstem{width:3px;height:16px;border-radius:0 0 3px 3px;opacity:.4;background:#444}
+.pshad{width:14px;height:5px;background:rgba(0,0,0,0.18);border-radius:50%;margin-top:2px}
+.ptag{margin-top:7px;background:var(--c-ink);color:#fffdf8;font-family:'Syne',sans-serif;font-size:10px;font-weight:700;letter-spacing:1.5px;padding:3px 10px;border-radius:var(--r-pill);white-space:nowrap;text-align:center}
+.ptime{font-size:10px;color:var(--c-ink2);font-weight:500;margin-top:3px;white-space:nowrap;text-align:center}
+.pb-home{background:#388e3c}.pb-edu{background:#1976d2}.pb-fun{background:#c62828}.pb-end{background:#6a1b9a}
+.wconn{height:2px;align-self:center;margin-top:40px}
+.wrow:not(.flip) .wconn{background:linear-gradient(90deg,var(--c-road),transparent)}
+.wrow.flip .wconn{background:linear-gradient(270deg,var(--c-road),transparent)}
+.wcard{background:var(--c-surface);border-radius:var(--r-card);padding:20px;box-shadow:var(--shadow-md);border:1px solid var(--c-border);position:relative;overflow:hidden}
+.wcard::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;border-radius:var(--r-card) var(--r-card) 0 0}
+.wcard.hc::before{background:#388e3c}.wcard.ec::before{background:#1976d2}.wcard.fc::before{background:#c62828}.wcard.nc::before{background:#6a1b9a}
+.chead{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:6px}
+.ctitle{font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--c-ink)}
+.ctitle .sub{font-size:.72rem;font-weight:600;color:var(--c-ink3);display:block;margin-top:2px;font-family:'Noto Sans SC',sans-serif}
+.tbadge{background:var(--c-ink);color:#fffdf8;font-size:10px;font-weight:700;padding:4px 11px;border-radius:var(--r-pill);white-space:nowrap;flex-shrink:0}
+.caddr{font-size:11px;color:var(--c-ink3);margin-bottom:8px}
+.cdesc{font-size:12.5px;line-height:1.78;color:var(--c-ink2);font-weight:300}
+.drow{display:flex;flex-direction:column;align-items:center;z-index:10;width:100%;max-width:880px}
+.dpill{background:var(--c-surface);border:1.5px solid var(--c-road);border-radius:var(--r-pill);padding:7px 20px;font-size:12px;font-weight:700;color:var(--c-ink);box-shadow:var(--shadow-sm);display:flex;align-items:center;gap:10px;z-index:11}
+.dpill span{font-size:10.5px;font-weight:400;color:var(--c-ink3)}
+.dstub{width:36px;background:var(--c-road);position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center}
+.dstub::before,.dstub::after{content:'';position:absolute;top:0;bottom:0;width:4px;background:var(--c-road-dk)}
+.dstub::before{left:0}.dstub::after{right:0}
+.sdashes{display:flex;flex-direction:column;align-items:center;gap:10px;padding:6px 0;animation:df 0.6s linear infinite}
+.sdash{width:4px;height:10px;background:rgba(255,255,255,.7);border-radius:2px;flex-shrink:0}
+.st{height:32px}.sb{height:32px}
+.ssec{margin-bottom:56px}
+.shead{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.sbadge{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.sbadge-e{background:#e3edf8}.sbadge-f{background:#fceaea}
+.shead h3{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:var(--c-ink)}
+.srange{background:var(--c-ink);color:#fffdf8;font-size:11px;font-weight:700;padding:4px 13px;border-radius:var(--r-pill);margin-left:auto}
+.tcol{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){.tcol{grid-template-columns:1fr}}
+.icard{background:var(--c-surface);border:1px solid var(--c-border);border-radius:var(--r-card);padding:18px;box-shadow:var(--shadow-sm)}
+.ictitle{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--c-ink3);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.ictitle::after{content:'';flex:1;height:1px;background:var(--c-border)}
+.xbox{background:linear-gradient(135deg,#fff5f4,#fff9f8);border:1px solid rgba(221,34,34,.18);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+.xhead{display:flex;align-items:center;gap:7px;font-size:9.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--c-xhs);margin-bottom:8px}
+.xdot{width:5px;height:5px;background:var(--c-xhs);border-radius:50%;display:inline-block}
+.xq{font-family:'Noto Serif SC',serif;font-size:12px;line-height:1.8;color:#3a1818;border-left:3px solid rgba(221,34,34,.3);padding-left:10px;font-weight:300}
+.ri{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid rgba(180,150,80,.12)}
+.ri:last-child{border-bottom:none;padding-bottom:0}
+.re{font-size:18px;flex-shrink:0;line-height:1.4;padding-top:1px}
+.rn{font-size:13px;font-weight:600;color:var(--c-ink);margin-bottom:3px}
+.rm{font-size:11px;color:var(--c-ink3);line-height:1.6}
+.rs{color:#c8861e;font-size:10.5px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.tag{font-size:9.5px;font-weight:700;padding:2px 8px;border-radius:var(--r-pill)}
+.tx{background:#fff0f0;color:var(--c-xhs);border:1px solid rgba(221,34,34,.2)}
+.ty{background:#fff4f0;color:var(--c-yelp);border:1px solid rgba(192,32,14,.2)}
+.tg{background:#e8f0fe;color:var(--c-google);border:1px solid rgba(25,103,210,.2)}
+.tt{background:#e8f8f2;color:var(--c-tri);border:1px solid rgba(0,144,96,.2)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:8px}
+.tcard{background:var(--c-surface);border:1px solid var(--c-border);border-radius:14px;padding:16px;display:flex;gap:12px;box-shadow:var(--shadow-sm)}
+.tico{font-size:24px;flex-shrink:0}
+.ttxt h4{font-size:13px;font-weight:700;margin-bottom:4px;color:var(--c-ink)}
+.ttxt p{font-size:12px;color:var(--c-ink2);line-height:1.6;font-weight:300}
+footer{background:var(--c-ink);padding:36px 24px;text-align:center;color:rgba(255,255,255,.38);font-size:12px;line-height:1.8}
+.flogo{font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:800;color:var(--c-gold-lt);margin-bottom:10px}
+nav{position:sticky;top:0;z-index:100;background:rgba(30,24,16,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06);display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:54px}
+.nlogo{font-family:'Syne',sans-serif;font-size:14px;font-weight:800;color:var(--c-gold-lt);display:flex;align-items:center;gap:8px}
+.nlinks{display:flex;gap:4px}
+.nlink{color:rgba(255,255,255,.6);font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:var(--r-pill);text-decoration:none}
+.nlink:hover{background:rgba(255,255,255,.08);color:#fff}
+.div{height:1px;background:var(--c-border);margin:0 0 40px}
+.fi{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}
+.fi.v{opacity:1;transform:none}
+@media(max-width:800px){.wrow,.wrow.flip{direction:ltr;grid-template-columns:60px 1fr}.wcol{grid-column:2;padding-right:0!important;padding-left:12px!important}.pcol{grid-column:1;grid-row:1}.wconn{display:none}.c-road{display:none}.map-inner{padding:24px 16px}.nlinks{display:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nlogo">🗺 NJ 一日游</div>
+  <div class="nlinks">
+    <a href="#route" class="nlink">路线地图</a>
+    <a href="#ptn" class="nlink">普林斯顿</a>
+    <a href="#edi" class="nlink">Supercharged</a>
+    <a href="#tips" class="nlink">出行贴士</a>
+  </div>
+</nav>
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow"><span class="live-dot"></span> 2026 · 03 · 18 · 星期三</div>
+    <h1 class="hero-title">新泽西<br><span class="accent">一日游</span></h1>
+    <p class="hero-sub">Jersey City 出发 · 普林斯顿大学 · Supercharged 卡丁车 · 回家</p>
+    <div class="route-chips">
+      <span class="route-chip">🏠 Bisby · JC</span>
+      <span class="route-arrow">→</span>
+      <span class="route-chip">🎓 Princeton</span>
+      <span class="route-arrow">→</span>
+      <span class="route-chip">🏎 Edison</span>
+      <span class="route-arrow">→</span>
+      <span class="route-chip">🏁 回家</span>
+    </div>
+    <div class="source-row">
+      <span class="src-badge src-xhs">🍠 小红书</span>
+      <span class="src-badge src-yelp">🟡 Yelp</span>
+      <span class="src-badge src-google">🔵 Google Maps</span>
+      <span class="src-badge src-tri">🟢 TripAdvisor</span>
+    </div>
+    <a href="#route" class="hero-cta">查看完整行程 ↓</a>
+  </div>
+  <div class="scroll-hint">↓<br>SCROLL</div>
+  <div class="hero-road"></div>
+</section>
+<div class="stats-strip">
+  <div class="stat-item"><div class="stat-num">~10h</div><div class="stat-label">全程时长</div></div>
+  <div class="stat-item"><div class="stat-num">110mi</div><div class="stat-label">驾车里程</div></div>
+  <div class="stat-item"><div class="stat-num">2</div><div class="stat-label">主要目的地</div></div>
+  <div class="stat-item"><div class="stat-num">4</div><div class="stat-label">数据来源平台</div></div>
+  <div class="stat-item"><div class="stat-num">免费</div><div class="stat-label">校园门票</div></div>
+</div>
+<div class="main">
+  <div class="sec-head fi" id="route"><h2>🗺 路线地图</h2><div class="line"></div><span class="en">Route Map</span></div>
+  <div class="map-box fi">
+    <div class="map-inner">
+      <div class="c-road"><div class="dashes"><div class="dash"></div><div class="dash"></div><div class="dash"></div><div class="dash"></div><div class="dash"></div><div class="dash"></div><div class="dash"></div><div class="dash"></div><div class="dash"></div><div class="dash"></div><div class="dash"></div><div class="dash"></div></div></div>
+      <div class="wrow">
+        <div class="wcol"><div class="wcard hc"><div class="chead"><div class="ctitle">Bisby at Newport<span class="sub">出发点 · Jersey City</span></div><span class="tbadge">08:30 AM</span></div><div class="caddr">📍 30 Park Ln N, Jersey City, NJ 07310</div><div class="cdesc">建议 8:30 出发避开早高峰。走 NJ Turnpike South → Exit 9 → US-1 South，全程约 57 英里，正常行驶约 1 小时 10 分钟到达普林斯顿。</div></div></div>
+        <div class="pcol"><div class="pin"><div class="pball pb-home"><div class="pball-i">🏠</div></div><div class="pstem"></div><div class="pshad"></div></div><div class="ptag">出发</div><div class="ptime">08:30 AM</div></div>
+        <div></div>
+      </div>
+      <div class="drow"><div class="dstub st"><div class="sdashes"><div class="sdash"></div><div class="sdash"></div></div></div><div class="dpill">🚗 NJ Turnpike → US-1 South <span>约 1h 10min · 57 英里</span></div><div class="dstub sb"><div class="sdashes"><div class="sdash"></div><div class="sdash"></div></div></div></div>
+      <div class="wrow flip">
+        <div class="wcol"><div class="wcard ec"><div class="chead"><div class="ctitle">Princeton University<span class="sub">普林斯顿大学 · 王子屯</span></div><span class="tbadge">09:45–13:00</span></div><div class="caddr">📍 Nassau Hall, Princeton, NJ 08542 · 游览约 3 小时</div><div class="cdesc">常春藤盟校，US News 全美第一。哥特式建筑群极具欧洲古堡氛围，三月中旬花开，是拍照出片的绝佳季节。校园全天免费对外开放。</div></div></div>
+        <div class="pcol"><div class="pin"><div class="pball pb-edu"><div class="pball-i">🎓</div></div><div class="pstem"></div><div class="pshad"></div></div><div class="ptag">普林斯顿</div><div class="ptime">09:45–13:00</div></div>
+        <div></div>
+      </div>
+      <div class="drow"><div class="dstub st"><div class="sdashes"><div class="sdash"></div><div class="sdash"></div></div></div><div class="dpill">🚗 US-1 North <span>约 40min · 25 英里</span></div><div class="dstub sb"><div class="sdashes"><div class="sdash"></div><div class="sdash"></div></div></div></div>
+      <div class="wrow">
+        <div class="wcol"><div class="wcard fc"><div class="chead"><div class="ctitle">Supercharged Entertainment<span class="sub">全球最大室内卡丁车 · Edison</span></div><span class="tbadge">13:45–17:30</span></div><div class="caddr">📍 987 US-1, Edison, NJ 08817 · 游玩约 3.75 小时</div><div class="cdesc">Google 4.8★ · 近 13,000 条评价 · TripAdvisor 2025 年度大奖。卡丁车 + 斧头投掷 + 双层街机 + VR。<br><br>⚠️ <strong>务必提前网上购票</strong>，现场排队极长！</div></div></div>
+        <div class="pcol"><div class="pin"><div class="pball pb-fun"><div class="pball-i">🏎</div></div><div class="pstem"></div><div class="pshad"></div></div><div class="ptag">Edison</div><div class="ptime">13:45–17:30</div></div>
+        <div></div>
+      </div>
+      <div class="drow"><div class="dstub st"><div class="sdashes"><div class="sdash"></div><div class="sdash"></div></div></div><div class="dpill">🚗 NJ Turnpike North <span>约 40min · 28 英里</span></div><div class="dstub sb"><div class="sdashes"><div class="sdash"></div><div class="sdash"></div></div></div></div>
+      <div class="wrow flip">
+        <div class="wcol"><div class="wcard nc"><div class="chead"><div class="ctitle">返回 · Bisby at Newport<span class="sub">回到 Jersey City · 任务完成 🎉</span></div><span class="tbadge">~18:15 PM</span></div><div class="caddr">📍 30 Park Ln N, Jersey City, NJ 07310</div><div class="cdesc">走 NJ Turnpike North 约 40 分钟返回。注意晚高峰（17–19 点），建议 17:30 前出发或 19:00 后再走，可节省约 20 分钟。</div></div></div>
+        <div class="pcol"><div class="pin"><div class="pball pb-end"><div class="pball-i">🏁</div></div><div class="pstem"></div><div class="pshad"></div></div><div class="ptag">到家</div><div class="ptime">~18:15 PM</div></div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+  <div id="ptn" class="ssec fi">
+    <div class="shead"><div class="sbadge sbadge-e">🎓</div><div><h3>普林斯顿大学</h3><div style="font-size:12px;color:var(--c-ink3)">09:45 AM – 01:00 PM</div></div><span class="srange">游览约 3 小时</span></div>
+    <div class="xbox"><div class="xhead"><span class="xdot"></span> 小红书真实帖子摘要</div><div class="xq">「Blair Arch 学院哥特式风格，像英式古堡，有霍格沃茨的感觉。Chapel 是世界第二大大学附属教堂，彩色玻璃庄严又绚彩，很适合打卡出片。Nassau St 上有一家很受欢迎的 cheese steak 叫 Hoagie Haven，学生们下课最爱去。强烈推荐 Chez Alice Patisserie（5 Palmer Square W），非常精致的法式甜品，性价比超高，室内装修超好看！」</div></div>
+    <div class="tcol">
+      <div class="icard"><div class="ictitle">🏛 景点打卡路线</div>
+        <div class="ri"><div class="re">⛩</div><div><div class="rn">FitzRandolph Gate 正门</div><div class="rm">打卡起点 · 铜虎雕像 · 传说走过此门不能毕业<div class="tags"><span class="tag tx">🍠 必拍</span></div></div></div></div>
+        <div class="ri"><div class="re">🏛</div><div><div class="rn">Nassau Hall <span class="rs">★★★★★</span> 4.9</div><div class="rm">1756年建成 · 曾是美国国会 · Google 94条<div class="tags"><span class="tag tx">🍠 强推</span><span class="tag tg">Google极高评</span></div></div></div></div>
+        <div class="ri"><div class="re">🏰</div><div><div class="rn">Blair Arch</div><div class="rm">「像霍格沃茨」（小红书原话）<div class="tags"><span class="tag tx">🍠 霍格沃茨感</span></div></div></div></div>
+        <div class="ri"><div class="re">⛪</div><div><div class="rn">University Chapel</div><div class="rm">世界第二大学附属教堂 · 彩绘玻璃极美 · 阳光下梦幻<div class="tags"><span class="tag tx">🍠 出片圣地</span><span class="tag tt">TripAdvisor推荐</span></div></div></div></div>
+        <div class="ri"><div class="re">🎨</div><div><div class="rn">Art Museum 🆓</div><div class="rm">免费 · 2025年10月重开 · 11.7万件藏品<div class="tags"><span class="tag tt">TripAdvisor #1</span></div></div></div></div>
+        <div class="ri"><div class="re">🛍</div><div><div class="rn">Palmer Square & Nassau Street</div><div class="rm">逛街 + 买纪念品 · Princeton Bookstore橙色系超出片<div class="tags"><span class="tag tx">🍠 推荐</span></div></div></div></div>
+      </div>
+      <div class="icard"><div class="ictitle">🍽 午餐 & 甜品推荐</div>
+        <div class="ri"><div class="re">🥐</div><div><div class="rn">Chez Alice Patisserie ⭐ 首选</div><div class="rm">5 Palmer Square W · 法式精品甜品<br>「性价比超高，装修超好看，可预约下午茶」<div class="tags"><span class="tag tx">🍠 留学生强推</span></div></div></div></div>
+        <div class="ri"><div class="re">🥞</div><div><div class="rn">Jammin' Crepes <span class="rs">★★★★½</span> 4.5</div><div class="rm">20 Nassau St · 手工可丽饼 · 1,153条Google评价<div class="tags"><span class="tag tg">Google强推</span><span class="tag ty">Yelp精选</span></div></div></div></div>
+        <div class="ri"><div class="re">🌿</div><div><div class="rn">Agricola Eatery <span class="rs">★★★★½</span> 4.5</div><div class="rm">11 Witherspoon St · 农场直供 · 2,336条 · $$$<div class="tags"><span class="tag ty">Yelp Top 10</span></div></div></div></div>
+        <div class="ri"><div class="re">🥖</div><div><div class="rn">Hoagie Haven</div><div class="rm">Nassau St · 学生最爱 cheese steak<div class="tags"><span class="tag tx">🍠 学生推荐</span></div></div></div></div>
+        <div class="ri"><div class="re">🍦</div><div><div class="rn">The Bent Spoon（饭后必去）</div><div class="rm">手工Gelato · 本地当季口味 · 经常排队<div class="tags"><span class="tag ty">Yelp热门</span><span class="tag tx">🍠 打卡</span></div></div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="div"></div>
+  <div id="edi" class="ssec fi">
+    <div class="shead"><div class="sbadge sbadge-f">🏎</div><div><h3>Supercharged Entertainment</h3><div style="font-size:12px;color:var(--c-ink3)">Edison, NJ · 01:45 PM – 05:30 PM</div></div><span class="srange">游玩约 3.75 小时</span></div>
+    <div class="xbox"><div class="xhead"><span class="xdot"></span> 华人社区 & 小红书综合评价</div><div class="xq">「卡丁车多层赛道速度快，非常刺激，适合多人聚会。<strong>一定要提前网上购票！</strong>现场购票排队极长。Edison 是新泽西最大亚裔聚居区，周边中韩餐厅资源丰富，吃什么都方便。」</div></div>
+    <div class="tcol">
+      <div class="icard"><div class="ictitle">🎯 场馆玩法推荐</div>
+        <div class="ri"><div class="re">🏎</div><div><div class="rn">World's Largest Indoor Karting ⭐ 必玩</div><div class="rm">两条赛道各1,600ft · 25个高低落差 · 全程室内恒温<div class="tags"><span class="tag tg">Google 4.8★</span><span class="tag tt">2025年度大奖</span></div></div></div></div>
+        <div class="ri"><div class="re">🪓</div><div><div class="rn">Luxury Axe Throwing</div><div class="rm">19条豪华投掷道 · 私人包厢 · 附带餐饮<div class="tags"><span class="tag tt">TripAdvisor推荐</span></div></div></div></div>
+        <div class="ri"><div class="re">🕹</div><div><div class="rn">双层 Arcade + VR</div><div class="rm">近150款游戏机 · 兑奖中心 · VR另计费</div></div></div>
+        <div class="ri"><div class="re">⬆</div><div><div class="rn">Drop & Twist Tower</div><div class="rm">两层楼高自由落体旋转装置 · 刺激程度 ⭐⭐⭐⭐⭐</div></div></div>
+        <div class="ri"><div class="re">⛳</div><div><div class="rn">Topgolf Edison（旁边顺道）</div><div class="rm">Google 4.3★ / 5,736条 · 室内高尔夫+餐饮<div class="tags"><span class="tag tg">顺路可去</span></div></div></div></div>
+      </div>
+      <div class="icard"><div class="ictitle">🍔 晚餐推荐</div>
+        <div class="ri"><div class="re">🍔</div><div><div class="rn">Burgers & Brews（场内首选）</div><div class="rm">Supercharged自营 · 汉堡+薯条+奶昔 · 12点起<div class="tags"><span class="tag tg">场内必吃</span></div></div></div></div>
+        <div class="ri"><div class="re">🍺</div><div><div class="rn">Tommy's Tavern + Tap <span class="rs">★★★★</span> 4.4</div><div class="rm">1007 US-1 · 步行可达 · 美式+寿司+意面<div class="tags"><span class="tag ty">Yelp热门</span><span class="tag tg">Google高评</span></div></div></div></div>
+        <div class="ri"><div class="re">🍜</div><div><div class="rn">Edison 亚裔美食区</div><div class="rm">日式拉面、韩国烤肉、中餐馆应有尽有<div class="tags"><span class="tag tx">🍠 华人推荐</span></div></div></div></div>
+      </div>
+    </div>
+  </div>
+  <div id="tips" class="fi">
+    <div class="sec-head"><h2>💡 出行贴士</h2><div class="line"></div><span class="en">Travel Tips</span></div>
+    <div class="tgrid">
+      <div class="tcard"><div class="tico">🎟</div><div class="ttxt"><h4>Supercharged 提前购票</h4><p>务必在官网提前网购！现场排队极长，最多可省 30 分钟以上。（多条 Google 评价强调）</p></div></div>
+      <div class="tcard"><div class="tico">🅿</div><div class="ttxt"><h4>Princeton 停车</h4><p>推荐 Hulfish Garage 或 Chambers St Garage，约 $2/小时。游客停车 Lot 21 / Lot 23。</p></div></div>
+      <div class="tcard"><div class="tico">📸</div><div class="ttxt"><h4>拍照最佳时间</h4><p>Blair Arch 和 Chapel 上午光线最好。三月中旬可能有零星花开，小红书热门打卡地。</p></div></div>
+      <div class="tcard"><div class="tico">⛪</div><div class="ttxt"><h4>Chapel 开放确认</h4><p>教堂近期有维修工期，平日进入可能受限。出发前在官网确认当天开放时间。</p></div></div>
+      <div class="tcard"><div class="tico">🧥</div><div class="ttxt"><h4>3 月天气</h4><p>气温约 8–15°C，校园风大，建议带一件薄外套。全天温差较大。</p></div></div>
+      <div class="tcard"><div class="tico">⛽</div><div class="ttxt"><h4>沿途加油</h4><p>Edison US-1 沿线 Wawa 加油性价比高，比城区加油站便宜，顺路可以加满。</p></div></div>
+      <div class="tcard"><div class="tico">🚦</div><div class="ttxt"><h4>避开晚高峰</h4><p>从 Edison 回程建议 17:30 前出发或等 19:00 后再走，节省约 20 分钟。</p></div></div>
+      <div class="tcard"><div class="tico">🎨</div><div class="ttxt"><h4>Art Museum 免费</h4><p>2025 年 10 月刚重新开放，完全免费。出发前确认当天开馆时间！</p></div></div>
+    </div>
+  </div>
+</div>
+<footer>
+  <div class="flogo">🗺 NJ 一日游攻略</div>
+  <div>Jersey City · Princeton · Edison · 2026.03.18</div>
+  <div style="margin-top:8px">数据来源：<span style="color:#ff9090">小红书</span> · <span style="color:#ffc0a0">Yelp</span> · <span style="color:#90bcf8">Google Maps</span> · <span style="color:#80ddb8">TripAdvisor</span></div>
+  <div style="margin-top:6px;font-size:10px;opacity:.5">信息可能随时变化，出发前建议再次确认营业时间及票价。</div>
+</footer>
+<script>
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('v')})},{threshold:.12});
+document.querySelectorAll('.fi').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
